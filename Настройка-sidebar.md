@@ -27,3 +27,35 @@
 ```
 
 Для удобства настройку массива с меню можно вынести в отдельный класс
+
+```
+<?php
+
+namespace App\Helpers;
+
+class MenuHelper
+{
+    public static function getMenu(): array
+    {
+        return [
+            ['header' => 'РАЗДЕЛЫ САЙТА'],
+            [
+                'text' => 'Новости',
+                'icon' => 'far fa-fw fa-file',
+                'submenu' => [
+                    [
+                        'icon' => '',
+                        'shift' => 'ml-4',
+                        'text' => 'Список новостей',
+                        'route' => 'news.list',
+                    ],
+                ],
+            ],
+        ];
+    }
+}
+```
+
+Созданный класс вызываем в **config/adminlte.php**
+
+```'menu' => \App\Helpers\MenuHelper::getMenu(),```
