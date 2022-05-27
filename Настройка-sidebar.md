@@ -59,3 +59,9 @@ class MenuHelper
 Созданный класс вызываем в **config/adminlte.php**
 
 ```'menu' => \App\Helpers\MenuHelper::getMenu(),```
+
+Подробнее почитать про настройку меню можно в доках adminlte 
+
+https://github.com/jeroennoten/Laravel-AdminLTE/wiki/Menu-Configuration
+
+https://github.com/jeroennoten/Laravel-AdminLTE/wiki/Special-Menu-Items
